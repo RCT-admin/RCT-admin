@@ -15,3 +15,7 @@ Next.js, React and TypeScript provide the site and application routes. Tailwind 
 ## Implementation and status
 
 The project delivered the marketing foundation and content-migration framework. It is maintained as a private application and recovery project.
+
+## Public booking interface
+
+![Public Sazi homepage with a blank chauffeur booking form](../assets/sazi-booking.jpg)
